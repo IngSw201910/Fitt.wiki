@@ -31,7 +31,7 @@ Describanse ....
 ### Miguel Angel Chaves
 ![](https://siu1xq.bn.files.1drv.com/y4mUWqv8fnLtBKQUs-0R-R4-1b5lL4zhp5hXpIuV6l0o-vzpxtt5g6uJ7yA8gWDTjkWxuBOD13EjUCZxGrH2136RVgRNyyskOWlhbDEslJPD1gxsZ4ZoPh53L-IUacQ8MYfAjDdKz0Io8z1munp0eIWXeA4zS1oVWPJz4BqfFfJx9J3NrslpNkP2L6z7_9TLd-zGJ1YDsSt3I_umDwrTUs0KQ?width=200&height=200&cropmode=none)
 
-Describanse ....
+Estudiante de Ingeniería en sistemas del Instituto Politécnico Nacional, México y actualmente de la Pontificia Universidad Javeriana, Colombia; mexicano por nacimiento, quiero contribuir en el desarrollo y fortalecimiento de mi país.
 
 **Rol** PENDIENTE
 
