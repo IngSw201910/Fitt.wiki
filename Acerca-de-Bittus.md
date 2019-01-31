@@ -3,9 +3,9 @@
 
 ##  Integrantes
 ### Jhonny Alexander Parra
-![](https://comps.canstockphoto.com.mx/perfil-icono-ilustraci%C3%B3n-persona-dibujo_csp47186095.jpg)
+![](https://i.ibb.co/DW4gVyQ/image-2019-01-30.jpg)
 
-Describanse ....
+Nací el 14 de abril de 1999 en Bogotá, Colombia. Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego de graduarme del colegio escojí la carrera de ingeniería de sistemas ya que me gustaba el mundo de la computación, o eso decía yo, ya que nunca había tenido la oportunidad de programar. Actualmente soy estudiante de la Pontificia Universidad Javeriana y me encuentro en séptimo semestre. Me gustan los esports, los videojuegos retro, el cine y las series de televisión.
 
 **Rol** PENDIENTE
 
@@ -39,9 +39,9 @@ Estudiante de Ingeniería en sistemas del Instituto Politécnico Nacional, Méxi
 **Responsabilidades** PENDIENTE
 
 ### Juan Sebastian Triana
-![](https://comps.canstockphoto.com.mx/perfil-icono-ilustraci%C3%B3n-persona-dibujo_csp47186095.jpg)
+![](https://i.ibb.co/18gy9v1/Sebastian-Triana.png)
 
-Describanse ....
+Nací el 9 de junio de 1998 en Bogotá, Colombia. En mis primeros años estudie en el prescolar mi primera formación, a la edad de 5 años ingrese al Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso séptimo semestre de esta carrera, los énfasis por los que estoy interesado son: redes y sistemas distribuidos y construcción de software. Me gusta tocar la guitarra y ver muchas series.
 
 **Rol** PENDIENTE
 
