@@ -21,7 +21,7 @@ Describanse ....
 **Responsabilidades** PENDIENTE
 
 ### Miguel Ángel Beltrán
-![](https://avatars0.githubusercontent.com/u/41310419?s=460&v=4?width=200&height=200)
+![](https://avatars0.githubusercontent.com/u/41310419?s=460&v=4&width=200&height=200)
 
 Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana. Graduado de un instituto técnico en Fusagasugá Cundinamarca con titulo del SENA en mantenimiento de redes y computadores. Con aptitudes con la tecnología y actitudes con la programación.
 
