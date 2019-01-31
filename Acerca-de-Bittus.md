@@ -23,7 +23,7 @@ Describanse ....
 ### Miguel Ángel Beltrán
 ![](https://comps.canstockphoto.com.mx/perfil-icono-ilustraci%C3%B3n-persona-dibujo_csp47186095.jpg)
 
-Describanse ....
+Miguel Ángel Beltrán Rodríguez, estudiante de ingeniería de sistemas desde 2016. Graduado de un instituto técnico en Fusagasugá Cundinamarca con titulo del SENA en mantenimiento de redes y computadores. Con aptitudes con la tecnología y actitudes con la programación
 
 **Rol** PENDIENTE
 
