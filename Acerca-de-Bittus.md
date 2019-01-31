@@ -29,7 +29,7 @@ Describanse ....
 **Responsabilidades** PENDIENTE
 
 ### Miguel Angel Chaves
-![](https://comps.canstockphoto.com.mx/perfil-icono-ilustraci%C3%B3n-persona-dibujo_csp47186095.jpg)
+![](https://resizeimage.net/viewimg/MXq1ITRNQc4ZPtbn/fnZLj/30715871_2061402937414002_8065.jpg)
 
 Describanse ....
 
