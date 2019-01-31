@@ -29,7 +29,7 @@ Describanse ....
 **Responsabilidades** PENDIENTE
 
 ### Miguel Angel Chaves
-![](https://tsu1xq.bn.files.1drv.com/y4maO89sWAEJw5NW1w5X-KZGYX1igHo46k5onRkOw8pgfaNnryDBAKxrW0L_5iWpno-bfcSGwj103-5YI2H0vcjDj4DW4zD3670fwkclKgXwE7_F7QBtiT_Tj5K9NtXUEiXk93IX_X-W7nma1Um3e5_CbvFfVsO7-ABB9oX9o7D1kSKuRoMwHZw5l9be3wHxnhuPykrw8Bc0ytjaSDGJuQxwQ?width=300&height=300&cropmode=none)
+![](https://siu1xq.bn.files.1drv.com/y4mUWqv8fnLtBKQUs-0R-R4-1b5lL4zhp5hXpIuV6l0o-vzpxtt5g6uJ7yA8gWDTjkWxuBOD13EjUCZxGrH2136RVgRNyyskOWlhbDEslJPD1gxsZ4ZoPh53L-IUacQ8MYfAjDdKz0Io8z1munp0eIWXeA4zS1oVWPJz4BqfFfJx9J3NrslpNkP2L6z7_9TLd-zGJ1YDsSt3I_umDwrTUs0KQ?width=200&height=200&cropmode=none)
 
 Describanse ....
 
