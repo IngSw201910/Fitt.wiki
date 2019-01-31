@@ -41,7 +41,7 @@ Estudiante de Ingeniería en sistemas del Instituto Politécnico Nacional, Méxi
 ### Juan Sebastian Triana
 ![](https://i.ibb.co/18gy9v1/Sebastian-Triana.png)
 
-En mis primeros años estudie en el prescolar mi primera formación, a la edad de 5 años ingrese al Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso séptimo semestre de esta carrera, los énfasis por los que estoy interesado son: redes y sistemas distribuidos y construcción de software. Me gusta tocar la guitarra y ver muchas series.
+En mis primeros años estudie en el prescolar mi primera formación, a la edad de 5 años ingrese al Colegio Agustiniano Norte donde estudie hasta el grado Sexto de bachillerato, en el año posterior ingrese al Colegio Agustiniano Ciudad Salitre en donde me gradué a la edad de 17 años. Con algunas dudas sobre mi futuro me presente a la Pontificia Universidad Javeriana en donde me matricule en la carrera de Ingeniería de Sistemas. En la actualidad curso séptimo semestre de esta carrera, los énfasis por los que estoy interesado son: redes y sistemas distribuidos y construcción de software. Me gusta tocar la guitarra, ver muchas series y jugar videojuegos.
 
 **Rol** PENDIENTE
 
