@@ -1,1 +1,3 @@
 Welcome to the Fitt wiki!
+
+![](https://syu1xq.bn.files.1drv.com/y4mb2Mr2B5wSnKNkclvAJ6RBsFtB2iXL_23opxUPjEJKBfbWZzBrdG07Kt_B803TUn4PKT_7u9UbLPAKdhncZLDio0X_IjsHC7w5qOCyR5_B9N_okE32B3VMsOtJ4hORoT_AkIxp-jkjrRfNjiQTM_DndDNJf4C2f17xnMbiCAPTQ5eRqeJ4ukEmJpEEX5X4THFXQp1npGDMWZVLsEJxLo5Og?width=756&height=369&cropmode=none)
