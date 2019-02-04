@@ -12,7 +12,7 @@ Estudie mi primaria y bachillerato en el colegio distrital Colombia Viva. Luego 
 **Responsabilidades** PENDIENTE
 
 ### Laura Juliana Mora
-![](https://comps.canstockphoto.com.mx/perfil-icono-ilustraci%C3%B3n-persona-dibujo_csp47186095.jpg)
+![](https://scontent-mia3-1.xx.fbcdn.net/v/t1.0-9/45421926_1748972255228294_2561185957491507200_n.jpg?_nc_cat=106&_nc_ht=scontent-mia3-1.xx&oh=bc97cc3b2f08257ef32c6d484e50be77&oe=5CF75592)
 
 Nací el 16 de Octubre de 1998 en Bogotá, Colombia. En mis primeros años estudie en el jardín infantil La ardillita escolar, para el año del 2005 entre al colegio Nuestra Señora del Buen Consejo donde me gradué a la edad de 17 años en el año 2015. Tras tomar la decisión de estudiar ingeniería de sistemas entre a iniciar mi pregrado en la Pontificia Universidad Javeriana de Bogotá. Actualmente curso séptimo semestre de esta carrera. Como hobbies me gusta jugar tenis, leer, ver series y tocar el piano.  
 
